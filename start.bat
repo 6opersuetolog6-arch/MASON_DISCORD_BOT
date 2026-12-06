@@ -1,8 +1,1 @@
-@echo off
-cd /d "%~dp0"
-if not exist .venv\Scripts\python.exe (
-  py -m venv .venv
-  .venv\Scripts\python.exe -m pip install -r requirements.txt
-)
-.venv\Scripts\python.exe main.py
-pause
+QGVjaG8gb2ZmCmNkIC9kICIl~ZHAwIgppZiBub3QgZXhpc3QgLnZlbnZcU2NyaXB0c1xweXRob24uZXhlICgKICBweSAtbSB2ZW52IC52ZW52CiAgLnZlbnZcU2NyaXB0c1xweXRob24uZXhlIC1tIHBpcCBpbnN0YWxsIC1yIHJlcXVpcmVtZW50cy50eHQpCi52ZW52XFNjcmlwdHNccHl0aG9uLmV4ZSBtYWluLnB5CnBhdXNlCg==
